@@ -1,0 +1,8 @@
+streamlit
+streamlit-shadcn-ui
+openai
+tavily-python
+pypdf
+python-dotenv
+python-docx
+pytest

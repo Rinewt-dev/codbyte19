@@ -1,0 +1,15 @@
+# Entorno y dependencias
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Secretos — NUNCA subir
+.env
+
+# Nota: datos/cache/*.json se versiona a propósito (demos congeladas
+# para que el pitch no dependa del wifi).
+
+# Artefactos del sistema
+.DS_Store
+Thumbs.db
